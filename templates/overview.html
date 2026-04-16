@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee+Shade&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap"
+      rel="stylesheet"
+    />
+    <!-- STYLING -->
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        overflow-x: hidden;
+      }
+
+      body {
+        min-height: 100vh;
+        background: linear-gradient(
+          135deg,
+          rgb(38, 141, 33) 0%,
+          rgb(64, 179, 112) 50%,
+
+          rgb(136, 203, 88) 100%
+        );
+      }
+
+      .farm-title {
+        font-family: "Bungee Shade", sans-serif;
+        font-size: 1.5rem;
+        color: white;
+        display: flex;
+        /* align-items: center; */
+        justify-content: center;
+        margin: 8vh auto 3vh auto;
+        transform: rotate(-5deg);
+      }
+
+      /* h1:hover {
+        font-size: 3rem;
+        cursor: pointer;
+      } */
+
+      .cards-container {
+        width: 100vw;
+      }
+
+      .product-card {
+        margin: 10vh auto;
+        width: 70vw;
+        height: 10vh;
+        background: linear-gradient(
+          135deg,
+          rgba(48, 155, 42, 1) 0%,
+          rgba(87, 199, 133, 1) 50%,
+          rgba(237, 221, 83, 1) 100%
+        );
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: skew(-20deg);
+        box-shadow: 10px 5px 40px rgb(38, 141, 33);
+      }
+
+      .product-card div {
+        font-family: "Story Script", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex: 1 1 auto;
+        height: 95%;
+        border: 1px grey;
+      }
+
+      .product-card div span {
+        transform: skew(20deg);
+      }
+
+      .product-image,
+      .product-organic,
+      .product-quantity,
+      .product-price {
+        background-color: white;
+      }
+
+      .product-name {
+        color: white;
+
+        background: linear-gradient(
+          135deg,
+          rgba(48, 155, 42, 1) 0%,
+          rgba(87, 199, 133, 1) 50%,
+          rgb(170, 237, 83) 100%
+        );
+      }
+
+      .product-image,
+      .product-name {
+        font-size: 2rem;
+      }
+
+      .product-organic {
+        font-size: 1.5rem;
+        color: green;
+      }
+
+      .product-organic,
+      .product-price {
+        font-weight: 900;
+      }
+
+      .product-details-btn span {
+        width: 80%;
+        margin: auto;
+      }
+
+      button {
+        border: 1px green;
+        border-radius: 10px;
+        background: linear-gradient(
+          135deg,
+          rgba(48, 155, 42, 1) 0%,
+          rgba(87, 199, 133, 1) 50%
+        );
+        width: 100%;
+        height: 30px;
+      }
+
+      button:hover {
+        cursor: pointer;
+      }
+
+      .product-card:hover {
+        width: 72vw;
+        height: 12vh;
+      }
+
+      a {
+        text-decoration: none;
+        color: white;
+        font-family: "Story Script", sans-serif;
+        font-size: 1.5rem;
+      }
+
+      .not-organic {
+        display: none;
+      }
+    </style>
+
+    <title>Farm Fresh</title>
+  </head>
+
+  <!-- CONTENT -->
+
+  <body>
+    <div class="container">
+      <div class="farm-title">
+        <h1>Farm Fresh</h1>
+      </div>
+      <div class="cards-container">{%PRODUCTCARDS%}</div>
+    </div>
+  </body>
+</html>

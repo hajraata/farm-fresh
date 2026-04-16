@@ -1,0 +1,57 @@
+[
+  {
+    "id": 0,
+    "productName": "Honeycrisp Apples",
+    "image": "🍎",
+    "from": "US",
+    "nutrients": "Carbohydrates, Sugar, Fibre",
+    "quantity": "6 🍎",
+    "price": "$ 10.00",
+    "organic": true,
+    "description": "The Honeycrisp is a crisp, juicy and intensely sweet apple with a subtle hint of honey, which gives it its name. Its creamy flesh is resistant to oxidation and stays fresh for a long time, even once cut. Large in size with red skin streaked with yellow, it is as appealing for its appearance as it is for its explosive texture in the mouth."
+  },
+  {
+    "id": 1,
+    "productName": "Kiwi",
+    "image": "🥝",
+    "from": "Italy",
+    "nutrients": "Carbohydrates, Vitamin C, Fiber",
+    "quantity": "4 🥝",
+    "price": "$ 6.00",
+    "organic": true,
+    "description": "With its beautiful, slightly acidic green flesh and its hairy brown skin, the kiwi is a unique little fruit that is good at any time of the day! With more vitamin C than an orange, kiwis have many health benefits. Among other things, it may strengthen the immune system and help digestion and intestinal transit, thanks to its high vitamin C and fiber content. As they are composed mostly of water, kiwis are also very low in calories."
+  },
+  {
+    "id": 2,
+    "productName": "Sweet Corn",
+    "image": "🌽",
+    "from": "Canada",
+    "nutrients": "Carbohydrates, Protein, Fiber",
+    "quantity": "4 🌽",
+    "price": "$ 6.00",
+    "organic": false,
+    "description": "Corn is more than just a delicious side dish — it's naturally rich in essential nutrients that support your health. A medium ear of corn (approximately 85g) provides a good source of Vitamin C, which helps support a healthy immune system and acts as a powerful antioxidant. It also contains Magnesium and Manganese, two key minerals that play an important role in bone development, energy production, and maintaining a strong skeletal structure."
+  },
+  {
+    "id": 3,
+    "productName": "Tomato",
+    "image": "🍅",
+    "from": "Canada",
+    "nutrients": "Vitamin A, Vitamin K, Iron, Pottasium",
+    "quantity": "1 🍅",
+    "price": "$ 0.90",
+    "organic": true,
+    "description": "Grown in a controlled environment, greenhouse red tomatoes are distinguished by their sweet flavour and juicy texture. Enjoy it raw in salads or sandwiches, or add it to cooked dishes for a touch of color and freshness. You can also use it to prepare tasty, aromatic sauces."
+  },
+  {
+    "id": 4,
+    "productName": "Green Bell Pepper",
+    "image": "🫑",
+    "from": "Canada",
+    "nutrients": "Vitamin C, Fiber",
+    "quantity": "1 🫑",
+    "price": "$ 2.40",
+    "organic": true,
+    "description": "Whether eaten with dip or added to a stir-fry, raw or cooked, green bell peppers are always excellent. Low in calories, it is a green vegetable rich in vitamins and minerals and is one of the vegetables with the highest fiber content. There is a rumor that 3-bump peppers are male and 4-bump peppers are female and that one is better for cooking and the other is better for raw. This is simply not true!"
+  }
+]
